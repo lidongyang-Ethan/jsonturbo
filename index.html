@@ -7,12 +7,11 @@
   仓库：  https://github.com/lidongyang-Ethan/jsonturbo
 
   还需替换的（等产品上架后）：
-    TODO-A  "Add to Chrome" 按钮 → 指向 Chrome Web Store 的真实链接
-    TODO-B  "Get Pro" 按钮       → 指向 Creem 结账页的真实链接
-    目前这两个都指向 #pricing，不会 404。
+    商店条目公开后，把 Chrome Web Store 状态替换为真实的安装链接。
+    Pro 开放购买后再添加结账链接。
 
   已填好，改名时用编辑器全局替换即可：
-    产品名 JSONTurbo / 运营者 Dongyang Li / 邮箱 leo.dream.cn@gmail.com
+    产品名 JSONTurbo / 运营者 Dongyang Li / 邮箱 dongyangdev@163.com
   ============================================================
 -->
 <html lang="en">
@@ -20,9 +19,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>JSONTurbo — read large JSON without freezing Chrome</title>
-<meta name="description" content="A Chrome extension that formats, searches and inspects JSON at any size — up to 50 MB — entirely on your machine. No uploads, no lag, no subscription." />
+<meta name="description" content="A Chrome extension to format, search and inspect JSON up to 2 MB on your device." />
 <meta property="og:title" content="JSONTurbo — read large JSON without freezing Chrome" />
-<meta property="og:description" content="Format, search and inspect JSON up to 50 MB. 100% local. One-time Pro." />
+<meta property="og:description" content="Format, search and inspect JSON up to 2 MB on your device." />
 <meta property="og:type" content="website" />
 <script>document.documentElement.classList.add('js');</script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230a0b0e'/><text y='72' x='50' text-anchor='middle' font-size='58' font-family='monospace' fill='%237c9cff'>{}</text></svg>" />
@@ -361,7 +360,7 @@
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <a class="btn btn-primary btn-sm" href="#pricing">Get Pro — $14.99</a>
+    <a class="btn btn-primary btn-sm" href="#pricing">Compare plans</a>
   </div>
 </header>
 
@@ -373,34 +372,33 @@
       <span class="eyebrow"><span class="dot"></span>Chrome &amp; Edge extension</span>
       <h1>Read big JSON. <span class="grad">Without the freeze.</span></h1>
       <p class="sub">
-        Chrome gives up somewhere around 2&nbsp;MB. JSONTurbo keeps going to <strong>50&nbsp;MB</strong> —
-        renders it through a windowed tree, searches inside collapsed branches, and runs
-        <strong>entirely on your machine</strong>.
+        Format and search JSON up to <strong>2&nbsp;MB</strong> in an interactive tree.
+        Everything runs <strong>on your device</strong>.
       </p>
       <div class="cta-row">
         <a class="btn btn-accent" href="#pricing">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2c1.7 0 3.2.5 4.5 1.4L12 12h9.9A10 10 0 0 0 12 4Zm-8 8a8 8 0 0 1 1.3-4.4l4 6.9A8 8 0 0 1 4 12Zm8 8a8 8 0 0 1-3.5-.8l3.6-6.2 3.6 6.2A8 8 0 0 1 12 20Z"/></svg>
-          Add to Chrome — Free
+          See the free plan
         </a>
         <a class="btn btn-ghost" href="#pricing">See what Pro adds</a>
       </div>
       <div class="trust">
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Free for files up to 2 MB</span>
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>No account required</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>One-time payment, no subscription</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Local processing</span>
       </div>
 
       <!-- window mockup -->
       <div class="shot reveal" aria-hidden="true">
         <div class="wbar">
           <span class="dot-3 r"></span><span class="dot-3 y"></span><span class="dot-3 g"></span>
-          <div class="wurl">https://api.example.com/v2/metrics?page=4&amp;limit=250000</div>
+          <div class="wurl">https://api.example.com/v2/metrics?page=4&amp;limit=250</div>
           <span class="tag">JSON</span>
         </div>
         <div class="wtool">
           <div class="wsearch">
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-            <span>searching <span class="hit">revenue</span> across 812,344 nodes…</span>
+            <span>Search: <span class="hit">revenue</span></span>
           </div>
           <span class="chip on">Path copy</span>
           <span class="chip">Export</span>
@@ -409,7 +407,7 @@
           <div class="row"><span class="ln">1</span><span class="body"><span class="tp">{</span></span></div>
           <div class="row"><span class="ln">2</span><span class="body" style="--indent:1"><span class="caret">▾</span><span class="tk">"meta"</span><span class="tp">: {</span></span></div>
           <div class="row"><span class="ln">3</span><span class="body" style="--indent:2"><span class="tk">"page"</span><span class="tp">: </span><span class="tn">4</span><span class="tp">,</span></span></div>
-          <div class="row"><span class="ln">4</span><span class="body" style="--indent:2"><span class="tk">"limit"</span><span class="tp">: </span><span class="tn">250000</span><span class="tp">,</span></span></div>
+          <div class="row"><span class="ln">4</span><span class="body" style="--indent:2"><span class="tk">"limit"</span><span class="tp">: </span><span class="tn">250</span><span class="tp">,</span></span></div>
           <div class="row"><span class="ln">5</span><span class="body" style="--indent:2"><span class="tk">"truncated"</span><span class="tp">: </span><span class="tb">false</span></span></div>
           <div class="row"><span class="ln">6</span><span class="body" style="--indent:1"><span class="tp">},</span></span></div>
           <div class="row"><span class="ln">7</span><span class="body" style="--indent:1"><span class="caret">▾</span><span class="tk">"records"</span><span class="tp">: [</span></span></div>
@@ -420,18 +418,13 @@
           <div class="row"><span class="ln">12</span><span class="body" style="--indent:3"><span class="tk">"active"</span><span class="tp">: </span><span class="tb">true</span><span class="tp">,</span></span></div>
           <div class="row"><span class="ln">13</span><span class="body" style="--indent:3"><span class="tk">"churned_at"</span><span class="tp">: </span><span class="tnul">null</span></span></div>
           <div class="row"><span class="ln">14</span><span class="body" style="--indent:2"><span class="tp">},</span></span></div>
-          <div class="row"><span class="ln">15</span><span class="body" style="--indent:2"><span class="caret">▸</span><span class="tp">{ … 249,998 more }</span></span></div>
+          <div class="row"><span class="ln">15</span><span class="body" style="--indent:2"><span class="caret">▸</span><span class="tp">{ … 249 more }</span></span></div>
           <div class="row"><span class="ln">16</span><span class="body" style="--indent:1"><span class="tp">]</span></span></div>
           <div class="row"><span class="ln">17</span><span class="body"><span class="tp">}</span></span></div>
         </div>
         <div class="wfoot">
-          <span>48.2 MB</span>
-          <span>812,344 nodes</span>
-          <span>0 requests sent</span>
-          <span class="okc">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>
-            parsed in 1.2s
-          </span>
+          <span>Sample JSON document</span>
+          <span>Processed locally</span>
         </div>
       </div>
     </div>
@@ -440,10 +433,10 @@
   <!-- ============ STATS ============ -->
   <section class="wrap" style="padding-bottom:8px">
     <div class="stats reveal">
-      <div class="stat"><b>50 MB</b><span>Large-file ceiling on Pro</span></div>
+      <div class="stat"><b>2 MB</b><span>Free version file limit</span></div>
       <div class="stat"><b>100%</b><span>Processed locally</span></div>
-      <div class="stat"><b>0</b><span>Network requests made</span></div>
-      <div class="stat"><b>1</b><span>Payment, no renewals</span></div>
+      <div class="stat"><b>0</b><span>JSON uploads</span></div>
+      <div class="stat"><b>2</b><span>Type generation languages</span></div>
     </div>
   </section>
 
@@ -492,8 +485,8 @@
       <div class="grid reveal">
         <article class="card">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z"/></svg></div>
-          <h3>Streams instead of choking</h3>
-          <p>One synchronous parse, then the tree is built lazily — only the rows on screen ever touch the DOM. Scrolling, typing and switching tabs stay responsive even at 50 MB.</p>
+          <h3>Expand branches on demand</h3>
+          <p>The viewer builds branches as you open them and renders only the rows near the viewport.</p>
         </article>
         <article class="card">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M3 15h18"/></svg></div>
@@ -581,7 +574,7 @@
             <li class="dim"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M18 6 6 18M6 6l12 12"/></svg>Files over 2 MB</li>
             <li class="dim"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M18 6 6 18M6 6l12 12"/></svg>Files over 2 MB &amp; CSV/YAML export</li>
           </ul>
-          <a class="btn btn-ghost" href="#pricing">Add to Chrome</a>
+          <span class="plan-note">Coming to the Chrome Web Store</span>
         </div>
 
         <div class="plan pro reveal">
@@ -595,10 +588,10 @@
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Swift &amp; Kotlin type generation</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Export to CSV, TSV and YAML</li>
           </ul>
-          <span class="btn btn-accent" style="opacity:.5;cursor:not-allowed">Get Pro — coming soon</span>
+          <span class="plan-note">Coming in a later release</span>
         </div>
       </div>
-      <p class="fine">Pro is not on sale yet. The free version works today. Pro ships once the license system is done — no payment page is live.</p>
+      <p class="fine">The free version is planned for the Chrome Web Store. Pro purchases will open in a later release.</p>
     </div>
   </section>
 
@@ -616,19 +609,19 @@
         </details>
         <details>
           <summary>Does it send my data anywhere?</summary>
-          <p>No. There is no server component, no analytics and no telemetry. Parsing happens locally in your browser. The extension makes no network requests at all — open DevTools and watch the Network tab.</p>
+          <p>No. There is no server component, no analytics and no telemetry. Parsing happens locally in your browser. The extension never uploads the JSON you view.</p>
         </details>
         <details>
           <summary>When can I buy Pro?</summary>
-          <p>Not yet. The free version is ready and shipping now. Pro needs a license system so that paying actually unlocks something — that is being built next. There is no payment page live today, so you cannot be charged.</p>
+          <p>Pro purchases will open after license activation is ready.</p>
         </details>
         <details>
           <summary>Which browsers are supported?</summary>
           <p>Chrome and any Chromium-based browser that accepts Chrome Web Store packages, including Edge and Brave. Firefox support is not available yet.</p>
         </details>
         <details>
-          <summary>Refunds?</summary>
-          <p>Seven days, no questions asked. Reply to your receipt email and it is processed the same day.</p>
+          <summary>Will Pro purchases be refundable?</summary>
+          <p>See the refund terms when Pro becomes available.</p>
         </details>
         <details>
           <summary>Why one-time pricing instead of a subscription?</summary>
@@ -642,10 +635,9 @@
   <section class="final">
     <div class="wrap">
       <h2 style="max-width:20ch;margin:0 auto">Stop pasting JSON into a text editor.</h2>
-      <p class="lead" style="max-width:50ch;margin:18px auto 0">Install it in ten seconds. If it does not save you an afternoon in the first month, ask for your money back.</p>
+      <p class="lead" style="max-width:50ch;margin:18px auto 0">The free version is coming to the Chrome Web Store.</p>
       <div class="cta-row" style="justify-content:center;margin-top:32px">
-        <a class="btn btn-accent" href="#pricing">Add to Chrome — Free</a>
-        <a class="btn btn-ghost" href="#pricing">Buy Pro — $14.99</a>
+        <a class="btn btn-ghost" href="#pricing">Compare plans</a>
       </div>
     </div>
   </section>
@@ -660,10 +652,9 @@
         JSONTurbo
       </a>
       <nav class="foot-links">
-        <a href="#pricing">Chrome Web Store</a>
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
-        <a href="mailto:leo.dream.cn@gmail.com">Support</a>
+        <a href="mailto:dongyangdev@163.com">Support</a>
       </nav>
     </div>
     <p class="foot-op">

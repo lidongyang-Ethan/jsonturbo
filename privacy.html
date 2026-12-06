@@ -1,7 +1,7 @@
 <!doctype html>
 <!--
   隐私政策页
-  已填：Dongyang Li / leo.dream.cn@gmail.com / China / 2026-12-05。
+  已填：Dongyang Li / dongyangdev@163.com / China / 2026-12-05。
   要改就改这三处；且每一条承诺都必须和扩展的实际行为一致。
   ⚠️ 写了"没有埋点"就不能有一天加上统计。
 -->
@@ -54,58 +54,27 @@
 <main class="wrap">
   <span class="kicker">Legal</span>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: <span class="mono">December 5, 2026</span></p>
+  <p class="updated">Last updated: <span class="mono">December 6, 2026</span></p>
 
   <div class="callout">
-    <p><b>The short version:</b> JSONTurbo does not collect, transmit or sell your data. Everything it parses stays in your browser. There is no server to send it to.</p>
+    <p><b>The short version.</b> JSONTurbo processes page content in your browser. The extension sends no page content, URLs or parsed values to us or to third parties.</p>
   </div>
 
-  <h2>1. What this policy covers</h2>
-  <p>This policy covers the JSONTurbo browser extension and this website. It explains what happens to information when you install and use the extension, and when you purchase a license.</p>
+  <h2>1. Scope</h2>
+  <p>This policy covers the JSONTurbo browser extension and the JSONTurbo website.</p>
 
-  <h2>2. What the extension reads</h2>
-  <p>The extension must be able to inspect the pages you open in order to detect JSON documents. Specifically:</p>
-  <ul>
-    <li>It checks the <code>Content-Type</code> of each page you load.</li>
-    <li>If — and only if — that type indicates JSON, it reads the rendered JSON text in order to display it.</li>
-    <li>If the page is not JSON, the script exits immediately and does nothing further.</li>
-  </ul>
-  <p>This processing happens entirely inside your browser. No page content, URL, header, or parsed value is ever transmitted off your device.</p>
+  <h2>2. How the extension detects JSON</h2>
+  <p>The extension checks the MIME type of the top-level documents you open. For a JSON document, it reads the document text to build an interactive viewer. For <code>text/plain</code> documents, it reads the rendered <code>&lt;pre&gt;</code> text to check whether it starts with <code>{</code> or <code>[</code> after whitespace. This helps detect JSON served as plain text. For other MIME types, it stops after the type check.</p>
+  <p>Formatting, searching and type generation run locally. Copy and download write to your clipboard or downloads when you choose those actions.</p>
 
   <h2>3. What the extension stores</h2>
-  <p>The extension stores a small amount of configuration in your browser’s local extension storage: your theme preference, panel size, and — if you have purchased Pro — your license key. This data stays on your device and is removed when you uninstall the extension.</p>
+  <p>The extension saves your selected theme in Chrome's local extension storage. It does not save page content or browsing history in extension storage. It has no analytics or telemetry. Version 1.0.0 is free and does not request an account, payment or license key.</p>
 
-  <h2>4. What we do not do</h2>
-  <ul>
-    <li>No analytics, telemetry or usage statistics.</li>
-    <li>No advertising, tracking pixels or third-party scripts.</li>
-    <li>No profiling, and no selling or sharing of data with anyone.</li>
-    <li>No reading of pages that are not JSON.</li>
-    <li>No access to your browsing history, bookmarks or tabs beyond the page currently being rendered.</li>
-  </ul>
+  <h2>4. Website and support</h2>
+  <p>The website uses Google Fonts. When you load a page, your browser requests font files from Google and sends standard connection information such as your IP address. Our pages do not set cookies or run analytics code. If you email us, we use your email address and message to respond to your request.</p>
 
-  <h2>5. License activation</h2>
-  <p>When you activate a Pro license, the extension sends your license key to our licensing endpoint and receives a validation result. This request contains the license key and the extension version. It does <strong>not</strong> contain any JSON you have viewed, any URL you have visited, or any device fingerprint beyond what is technically necessary to process an HTTPS request. The result is cached locally so the extension works offline for up to 14 days at a time.</p>
-
-  <h2>6. Payments</h2>
-  <p>Purchases are processed by Creem, which acts as the merchant of record. Creem collects the information required to process your payment and to comply with tax law — typically your name, email address, country and payment details. We never see or store your card number. Creem’s own privacy policy governs that processing.</p>
-  <p>We retain your email address and order reference only as long as needed to provide support, honour refunds and meet accounting obligations.</p>
-
-  <h2>7. Cookies</h2>
-  <p>This website sets no cookies and runs no analytics. The checkout page hosted by our payment provider may set cookies required for fraud prevention and payment processing; those are governed by their policy.</p>
-
-  <h2>8. Your rights</h2>
-  <p>Depending on where you live, you may have the right to request access to, correction of, or deletion of the personal data we hold about you. In practice this is limited to your email address and order history. To make a request, email <a href="mailto:leo.dream.cn@gmail.com">leo.dream.cn@gmail.com</a> and we will respond within 30 days.</p>
-
-  <h2>9. Children</h2>
-  <p>The extension is a developer tool and is not directed at children under 13. We do not knowingly collect information from children.</p>
-
-  <h2>10. Changes to this policy</h2>
-  <p>If this policy changes, the updated version will be posted on this page with a new date. Material changes affecting what is collected will be announced in the extension’s release notes.</p>
-
-  <h2>11. Contact</h2>
-  <p>Questions about this policy: <a href="mailto:leo.dream.cn@gmail.com">leo.dream.cn@gmail.com</a></p>
-  <p>Data controller: Dongyang Li, China.</p>
+  <h2>5. Changes and contact</h2>
+  <p>Updates to this policy will appear on this page with the revision date. Contact Dongyang Li at <a href="mailto:dongyangdev@163.com">dongyangdev@163.com</a> with questions or requests about your data.</p>
 
   <hr />
   <p style="font-size:13px;color:var(--dim)">JSONTurbo is not affiliated with Google. Chrome is a trademark of Google LLC.</p>
